@@ -53,8 +53,8 @@ Next, commit the changes to the repository:
 
     git commit -s -m "I added some more stuff to the caching."
 
-**-s** means that you are signing-off on your commit with your name. This tells the PIMF team knows that you personally agree to your code being added to the PIMF core.
-**-m** is the message that goes with your commit. Provide a brief explanation of what you added or changed.
+* **-s** means that you are signing-off on your commit with your name. This tells the PIMF team knows that you personally agree to your code being added to the PIMF core.
+* **-m** is the message that goes with your commit. Provide a brief explanation of what you added or changed.
 
 ## Pushing to your Fork
 Now that your local repository has your committed changes, it’s time to push your new branch to your fork that is hosted in GitHub:
