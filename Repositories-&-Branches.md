@@ -1,3 +1,6 @@
+PIMF's home on GitHub is at https://github.com/gjerokrsteski/pimf. PIMF has several repositories. For basic contributions, the only repository you need to pay attention to is the pimf repository, located at https://github.com/gjerokrsteski/pimf.
+
+
 The pimf repository has multiple branches, each serving a specific purpose:
 - master - This is the PIMF release branch. Active development does not happen on this branch. This branch is only for the most recent, stable PIMF core code. When you download PIMF from https://github.com/gjerokrsteski/pimf/downloads, you are downloading directly from this master branch. Do not make pull requests to this branch.
 - develop - This is the working development branch. All proposed code changes and contributions by the community are pulled into this branch. When you make a pull request to the PIMF project, this is the branch you want to pull-request into.
