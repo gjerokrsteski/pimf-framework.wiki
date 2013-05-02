@@ -1,1 +1,0 @@
-The entire configuration provided is located in your applications **config.php** file. We recommend that you read through these files just to get a basic understanding of the options available to you. The file as it contains the basic configuration options for your application.
