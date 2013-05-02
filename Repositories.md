@@ -1,1 +1,0 @@
-PIMF's home on GitHub is at https://github.com/gjerokrsteski/pimf. PIMF has several repositories. For basic contributions, the only repository you need to pay attention to is the pimf repository, located at https://github.com/gjerokrsteski/pimf.
