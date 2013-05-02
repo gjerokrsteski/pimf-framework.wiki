@@ -1,0 +1,1 @@
+This tutorial explains the basics of contributing to a project on GitHub via the command-line. Read more here: http://krsteski.de/pimf/contributing-to-pimf-via-command-line.html
