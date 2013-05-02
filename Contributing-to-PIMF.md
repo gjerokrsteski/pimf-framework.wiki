@@ -66,10 +66,10 @@ Your branch has been successfully pushed to your fork on GitHub.
 ## Submitting a Pull Request
 The final step is to submit a pull request to the PIMF repository. This means that you are requesting that the PIMF team pull and merge your changes to the PIMF core. In your browser, visit your PIMF fork at https://github.com/username/pimf. Click on [Pull Request]. Next, make sure you choose the proper base and head repositories and branches:
 
-– base repo: pimf/pimf
-– base branch: develop
-– head repo: username/pimf
-– head branch: feature/[name of your feature]
+* base repo: pimf/pimf
+* base branch: develop
+* head repo: username/pimf
+* head branch: feature/[name of your feature]
 
 Use the form to write a more detailed description of the changes you made and why you made them. Finally, click [Send pull request]. That’s it! The changes you made have been submitted to the PIMF team.
 What’s next?
