@@ -1,6 +1,6 @@
 Storing items in the cache is simple. Simply call the put method on the Cache class:
 
-    Pimf_Cache::put('name', 'Taylor', 10);
+    Pimf_Cache::put('name', 'Rob', 10);
     
 The first parameter is the key to the cache item. You will use this key to retrieve the item from the cache. The second parameter is the 
 value of the item. The third parameter is the number of minutes you want the item to be cached.

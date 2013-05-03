@@ -11,7 +11,7 @@ Before using sessions, make sure an application key has been specified in the **
   */
   'session' => array(
 
-      // Session storage 'cookie', 'file', 'pdo', 'memcached', 'apc', 'redis', 'dba'
+      // Session storage 'cookie', 'file', 'memcached', 'apc', 'redis', 'dba', 'wincache', 'memory'
       'storage' => 'file',
 
       // If using file storage - default is null
