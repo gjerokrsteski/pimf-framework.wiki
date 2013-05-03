@@ -6,7 +6,7 @@ Generating a UUID
 $uuid = Pimf_Util_Uuid::generate();
 ```
 
-Yes, it is not the same UUID before generated :-)
+Yes, it is not the same UUID as generated before :-)
 ```php
 Pimf_Util_Uuid::generate() !== Pimf_Util_Uuid::generate()
 ```
