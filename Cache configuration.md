@@ -59,5 +59,9 @@ Redis is an open source, advanced key-value store. It is often referred to as a 
 hashes, lists, sets, and sorted sets. Before using the Redis cache storage, you must configure your Redis servers. Now you can just set the
 storage in the **config.php**file.
 
+The DBA is ultra-fast storage that uses the database (dbm-style) abstraction layer to cache/store your PHP objects, strings, integers or arrays. You don`t have
+to matter about the size of the cache-file. It depends on the free space of your disk. You have to compile your PHP "–enable-dba=shared" and
+"–with-[qdbm|flatfile|db4]" before using it.
+
 The "memory" cache storage does not actually cache anything to disk. It simply maintains an internal array of the cache data for the current
 request. This makes it perfect for unit testing your application in isolation from any storage mechanism. It should never be used as a "real" cache storage.

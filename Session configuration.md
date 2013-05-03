@@ -75,5 +75,9 @@ Before using Memcached sessions, you must configure your Memcached servers. Just
 
 Before using Redis sessions, you must configure your Redis servers. Just set the storage in the **config.php** file:
 
+The DBA is ultra-fast storage that uses the database (dbm-style) abstraction layer to cache/store your PHP objects, strings, integers or arrays. You don`t have
+to matter about the size of the cache-file. It depends on the free space of your disk. You have to compile your PHP "–enable-dba=shared" and
+"–with-[qdbm|flatfile|db4]" before using it.
+
 The "memory" session storage just uses a simple array to store your session data for the current request. This storage is perfect for unit
 testing your application since nothing is written to disk. It shouldn't ever be used as a "real" session storage.
