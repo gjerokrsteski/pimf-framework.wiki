@@ -1,7 +1,7 @@
 The identity map pattern is a database access design pattern used to improve performance by providing a context-specific, in-memory
 cache to prevent duplicate retrieval of the same object data from the database.
 
-``php
+```php
 $blogEntry = new AnyModelObject();
 $id        = 'some-unique-id-here';
 
@@ -13,7 +13,7 @@ if (true === $identityMap->hasId($id)) {
 ```
 
 Setting objects/instances inti the identity map.
-``php
+```php
 $identityMap->set($id, $blogEntry);
 
 if (true === $identityMap->hasObject($blogEntry)) {
