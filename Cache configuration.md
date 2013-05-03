@@ -1,0 +1,59 @@
+PIMF's caching makes it simple. PIMF provides five cache storages out of the box:
+
+- File System
+- Database
+- Memcached
+- APC
+- Redis
+- DBA
+- Memory (Arrays)
+
+By default, PIMF is configured to use the file system cache storage. It's ready to go out of the box with no configuration.
+The file system storage stores cached items as files in the cache directory. If you're satisfied with this storage, no other configuration is 
+required. You're ready to start using it.
+
+```php
+/*
+|--------------------------------------------------------------------------
+| Cache settings
+|--------------------------------------------------------------------------
+*/
+'cache' => array(
+
+   // Cache storage 'cookie', 'file', 'memcached', 'apc', 'redis', 'dba'
+   'storage' => 'file',
+
+   // If using file storage - default is null
+   'storage_path' => 'app/MyFirstBlog/_cache/',
+
+   // If using the PDO (database) cache storage
+   'database' => array(
+     'storage' => 'sqlite',
+     'database' => 'app/MyFirstBlog/_cache/blog-cache.db',
+   ),
+
+   // If using Memcached and APC to prevent collisions with other applications on the server.
+   // Feel free to change this value.
+   'key' => 'pimfmaster',
+
+   // Memcached servers - for more check out: http://memcached.org
+   'memcached' => array(
+     array('host' => '127.0.0.1', 'port' => 11211, 'weight' => 100),
+   ),
+),
+```
+
+The database cache storage uses a given database table as a simple key-value store. To get started, first set the name of the database 
+table in **config.php**. That's it. Once your configuration and table is setup, you're ready to start caching!
+
+Memcached is an ultra-fast, open-source distributed memory object caching system. Before using PIMFS's Memcached storage, you will need to
+install and configure Memcached and the PHP Memcache extension on your server. Once Memcached is installed on your server you must set the
+storage in the **config.php** file.
+
+
+Redis is an open source, advanced key-value store. It is often referred to as a data structure server since keys can contain strings,
+hashes, lists, sets, and sorted sets. Before using the Redis cache storage, you must configure your Redis servers. Now you can just set the
+storage in the **config.php**file.
+
+The "memory" cache storage does not actually cache anything to disk. It simply maintains an internal array of the cache data for the current
+request. This makes it perfect for unit testing your application in isolation from any storage mechanism. It should never be used as a "real" cache storage.
