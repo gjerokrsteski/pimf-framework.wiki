@@ -1,4 +1,4 @@
-You can work with Pimf_Request instance at anny class which extends the Pimf_Controller_Abstract class, or you can create it somewhere else
+You can work with Pimf_Request instance at any class which extends the Pimf_Controller_Abstract class, or you can create it somewhere else
 for at your application and retrieve the desired variables.
 
 Creating a new instance outside of the controller.
