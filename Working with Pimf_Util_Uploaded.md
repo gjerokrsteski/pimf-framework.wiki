@@ -20,7 +20,7 @@ Let Pimf_Util_Uploaded work for you.
 
       try {
 
-        $upload->move('path/to/your/images/dir', $upload->getClientOriginalName());
+        $uploaded->move('path/to/your/images/dir', $upload->getClientOriginalName());
 
       } catch (RuntimeException $e) {
         //error!!!
