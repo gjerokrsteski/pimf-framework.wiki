@@ -18,12 +18,12 @@ Static access
  $conf = Pimf_Registry::get('conf')
 ```
 
-**env** represents [Pam_Environment](https://github.com/gjerokrsteski/pimf/blob/master/core/Pimf/Environment.php) object which delivers methods for server and execution environment information.
+**env** represents [Pimf_Environment](https://github.com/gjerokrsteski/pimf/blob/master/core/Pimf/Environment.php) object which delivers methods for server and execution environment information.
 ```php
  $env = Pimf_Registry::get('env')
 ```
 
-**logger** represents [Pam_Logger](https://github.com/gjerokrsteski/pimf/blob/master/core/Pimf/Logger.php) object which delivers methods for common logging options into a file.
+**logger** represents [Pimf_Logger](https://github.com/gjerokrsteski/pimf/blob/master/core/Pimf/Logger.php) object which delivers methods for common logging options into a file.
 ```php
  $logger = Pimf_Registry::get('logger')
 ```
