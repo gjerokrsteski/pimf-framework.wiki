@@ -22,3 +22,13 @@ Static access
 ```php
  $env = Pimf_Registry::get('env')
 ```
+
+**logger** that represents [Pam_Logger](https://github.com/gjerokrsteski/pimf/blob/master/core/Pimf/Logger.php) object which delivers methods for common logging options into a file.
+```php
+ $logger = Pimf_Registry::get('logger')
+```
+
+**em** that represents [Pimf_EntityManager](https://github.com/gjerokrsteski/pimf/blob/master/core/Pimf/EntityManager.php) object which delivers methods for data persistence and object relational mapping.
+```php
+ $em = Pimf_Registry::get('em')
+```
