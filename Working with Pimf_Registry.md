@@ -13,7 +13,7 @@ Static access
 ```
 ### Following objects are directly accessible and come out of the box:
 
-**conf** repressnts the configuration list.
+**conf** represents the configuration list.
 ```php
  $conf = Pimf_Registry::get('conf')
 ```
