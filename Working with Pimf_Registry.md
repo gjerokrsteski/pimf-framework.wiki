@@ -11,7 +11,7 @@ Static access
  Pimf_Registry::set('your_key', "123")
  Pimf_Registry::get('your_key')
 ```
-### Following objects are directly accessible and came out of the box:
+### Following objects are directly accessible and come out of the box:
 
 **conf** repressnts the configuration list.
 ```php
