@@ -9,7 +9,7 @@ Retrieves the HTTP GET variables.
 
     $request->fromGet()->get('name');
 
-Retrieves theCLI arguments passed to script.
+Retrieves the CLI arguments passed to script.
 
     $request->fromCli()->get('name');
 
