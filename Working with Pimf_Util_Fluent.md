@@ -15,9 +15,16 @@ Or set the value of an attribute to null.
 $model->nullable();
 ```
 
-Here how it looks inside the $model
+Here how it looks inside the $model and the result by retrieving the properties data
 ```php
 'Lammy' === $model->name
 25      === $model->age
 null    === $model->nullable
+```
+
+Yes, you can retrieve the properties also in a old-school way - as a array!
+```php
+'Lammy' === $model['name']
+25      === $model['age']
+null    === $model['nullable']
 ```
