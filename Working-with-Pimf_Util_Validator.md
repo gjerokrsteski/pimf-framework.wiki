@@ -1,10 +1,10 @@
 Common usage:
 
     // first we check the input-parameters which are send with GET http method.
-    $validator = new Pimf_Util_Validator($this->request->fromGet());
+    $validator = new Pimf\Util\Validator($this->request->fromGet());
 
     if (!$validator->digit('id') || !$validator->value('id', '>', 0)) {
-      throw new Pimf_Controller_Exception('not valid entry for "id"');
+      throw new Pimf\Controller_Exception('not valid entry for "id"');
     }
 
 Or create a factory of rules:
@@ -23,7 +23,7 @@ Or create a factory of rules:
       'monitor' => 'alphaNumeric'
     );
 
-    $validator = Pimf_Util_Validator::factory($attributes, $rules);
+    $validator = Pimf\Util\Validator::factory($attributes, $rules);
 
      //...
     $validator->getErrors();

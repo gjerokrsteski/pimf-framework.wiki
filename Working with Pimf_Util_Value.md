@@ -3,7 +3,7 @@ A helper class that provides static methods to convert component property values
 ```php
 public function setPropertyName($value)
 {
-    $value = Pimf_Util_Value::ensureBoolean($value);
+    $value = Pimf\Util\Value::ensureBoolean($value);
     // $value is now of type boolean
 }
 ```

@@ -1,7 +1,7 @@
 Represents a enumeration and gives the ability to emulate and create enumeration objects natively in PHP like SplEnum.
 
 
-    class Month extends Pimf_Util_Enum {
+    class Month extends Pimf\Util\Enum {
        const __default = self::January;
     
        const January = 1;

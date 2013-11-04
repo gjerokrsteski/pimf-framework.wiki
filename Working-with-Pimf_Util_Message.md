@@ -1,8 +1,8 @@
-Pimf_Util_Message is responsible for general message formatting, used for message flashing or in combination with your translator.
+Pimf\Util\Message is responsible for general message formatting, used for message flashing or in combination with your translator.
 
 **Common usage**
 
-    $message = new Pimf_Util_Message(
+    $message = new Pimf\Util\Message(
        'Hello %your_name my name is %my_name! '
         .'I am %my_age, how old are you? I like %object!'
      );
@@ -24,7 +24,7 @@ Pimf_Util_Message is responsible for general message formatting, used for messag
 
 **Custom prefixed delimiter for the tokens**
 
-     $message = new Efs_Util_Message(
+     $message = new Efs_Util\Message(
       'Hello :your_name my name is :my_name! '
         .'I am :my_age, how old are you? I like :object!'
        );
@@ -38,7 +38,7 @@ Pimf_Util_Message is responsible for general message formatting, used for messag
 
 **Bind tokens at the initialisation**
 
-    $message = new Efs_Util_Message(
+    $message = new Efs_Util\Message(
       'Hello %your_name my name is %my_name! '
         .'I am %my_age, how old are you? I like %object!',
       array(

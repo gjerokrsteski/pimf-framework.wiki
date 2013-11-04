@@ -3,7 +3,7 @@ the PHP script memory usage information.
 
 ```php
   // Create new MemoryUsageInformation class
-  $memoryUsage = new Pimf_Util_MemoryUsage(true);
+  $memoryUsage = new Pimf\Util\MemoryUsage(true);
   // Set start
   $memoryUsage->setStart();
   // Set memory usage before loop

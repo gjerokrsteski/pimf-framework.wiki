@@ -1,6 +1,6 @@
 Wrapper for Lightweight Directory Access Protocol and for a access to "Directory Servers".
 
-For use please add the following to the end of the config.php file:
+For use please add the following to the end of the config.app.php file:
 ```php
 'ldap' => array(
 
@@ -20,11 +20,11 @@ For use please add the following to the end of the config.php file:
 ),
 ```
 
-### Usage of Pimf_Util_Ldap
+### Usage of Pimf\Util\Ldap
 
 Retrieve the current user of the application.
 ```php
-$ldap = new Pimf_Util_Ldap();
+$ldap = new Pimf\Util\Ldap();
 $user = $ldap->retrieve($token);
 ```
 

@@ -1,9 +1,9 @@
-You can work with Pimf_Request instance at any class which extends the Pimf_Controller_Abstract class, or you can create it somewhere else
+You can work with Pimf\Request instance at any class which extends the Pimf\Controller\Base class, or you can create it somewhere else
 for at your application and retrieve the desired variables.
 
 Creating a new instance outside of the controller.
 
-    $request = new Pimf_Request($_GET, $_POST, $_COOKIE, $_SERVER['argv']);
+    $request = new Pimf\Request($_GET, $_POST, $_COOKIE, $_SERVER['argv']);
 
 Retrieves the HTTP GET variables.
 

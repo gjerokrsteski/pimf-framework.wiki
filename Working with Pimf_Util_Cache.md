@@ -5,9 +5,9 @@ Reads/writes temporary data to cache files:
 $data    = 'some sample data here, as string, array or object';
 $cacheId = 'my.data.cache.id';
 
-Pimf_Cache::cache($cacheId, $data);
+Pimf\Cache::cache($cacheId, $data);
 
-$hasData = Pimf_Cache::cache($cacheId);
+$hasData = Pimf\Cache::cache($cacheId);
 
 if ($hasData !== null) {
   $data = $hasData

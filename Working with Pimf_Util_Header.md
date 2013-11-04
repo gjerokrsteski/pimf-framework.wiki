@@ -1,4 +1,4 @@
-The Pimf_Util_Header class is a container of static methods for HTTP headers. The Headers container will statically load Header objects
+The Pimf\Util\Header class is a container of static methods for HTTP headers. The Headers container will statically load Header objects
 as to reduce the overhead of header specific parsing. There are several implementations for the various types of Headers that one
 might encounter during the typical HTTP request.
 
@@ -7,36 +7,36 @@ on the response, or change the HTTP status code. Here's how it can be used:
 
 Removes previously set headers
 ```php
-Pimf_Util_Header::clear();
+Pimf\Util\Header::clear();
 ```
 
 Send JSON data
 ```php
-Pimf_Util_Header::clear();
-Pimf_Util_Header::contentTypeJson();
+Pimf\Util\Header::clear();
+Pimf\Util\Header::contentTypeJson();
 
-die(Pimf_Util_Json::encode(array('name'=>'Rob)));
+die(Pimf\Util\Json::encode(array('name'=>'Rob)));
 ```
 
 Sends file as header through any firewall and browser - IE6, IE7, IE8, IE9, FF3.6, FF11, Safari, Chrome, Opera.
 ```php
 $fileOrString = file_get_contents('path/to/samp.txt');
 $fileName     = 'a-cool-new-file-name.txt';
-Pimf_Util_Header::sendDownloadDialog($fileOrString, $fileName);
+Pimf\Util\Header::sendDownloadDialog($fileOrString, $fileName);
 ```
 
 Redirect to location
 ```php
 $url = 'https://github.com/gjerokrsteski/pimf/wiki':
-Pimf_Util_Header::toLocation($url);
+Pimf\Util\Header::toLocation($url);
 ```
 
 Send a 500er internal server error
 ```php
-Pimf_Util_Header::sendInternalServerError($msg = 'Whoops, we have problem!')
+Pimf\Util\Header::sendInternalServerError($msg = 'Whoops, we have problem!')
 ```
 
 Send a 404er page not found
 ```php
-Pimf_Util_Header::sendNotFound($msg = 'Sorry, page not found!')
+Pimf\Util\Header::sendNotFound($msg = 'Sorry, page not found!')
 ```

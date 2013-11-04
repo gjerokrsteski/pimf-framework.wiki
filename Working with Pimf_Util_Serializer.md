@@ -5,10 +5,10 @@ representation, igbinary stores php data structures in compact binary form.
 
 Serialize
 ```php
-$serializedItem = Pimf_Util_Serializer::serialize($item);
+$serializedItem = Pimf\Util\Serializer::serialize($item);
 ```
 
 Unserialize
 ```php
-$unserializedItem = Pimf_Util_Serializer::unserialize($serializedItem);
+$unserializedItem = Pimf\Util\Serializer::unserialize($serializedItem);
 ```

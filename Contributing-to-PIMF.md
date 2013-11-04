@@ -1,7 +1,7 @@
 This tutorial explains the basics of contributing to a project on GitHub via the command-line. The workflow can apply to most projects on GitHub, but in this case, we will be focused on the PIMF project. This tutorial is applicable to OSX, Linux and Windows. This tutorial assumes you have installed Git and you have created a GitHub account. If you haven’t already, look at the PIMF on GitHub documentation in order to familiarize yourself with PIMF’s repositories and branches.
 
 ## Forking PIMF
-Login to GitHub and visit the PIMF Repository. Click on the Fork button. This will create your own fork of PIMF in your own GitHub account. Your PIMF fork will be located at https://github.com/username/pimf (your GitHub username will be used in place of username).
+Login to GitHub and visit the PIMF Repository. Click on the Fork button. This will create your own fork of PIMF in your own GitHub account. Your PIMF fork will be located at https://github.com/username/pimf-framework (your GitHub username will be used in place of username).
 
 ## Cloning PIMF
 Open up the command-line or terminal and make a new directory where you can make development changes to PIMF:
@@ -11,14 +11,14 @@ Open up the command-line or terminal and make a new directory where you can make
 
 Next, clone the PIMF repository (not your fork you made):
 
-    git clone https://github.com/gjerokrsteski/pimf.git .
+    git clone https://github.com/gjerokrsteski/pimf-framework.git .
 
 Note: The reason you are cloning the original PIMF repository is – you can always pull down the most recent changes from the PIMF repository to your local repository.
 
 ## Adding your Fork
 Next, it’s time to add the fork you made as a remote repository:
 
-    git remote add fork git@github.com:username/pimf.git
+    git remote add fork git@github.com:username/pimf-framework.git
 
 Remember to replace username** with your GitHub username. *This is case-sensitive. You can verify that your fork was added by typing:
 
@@ -35,7 +35,7 @@ Next, you want to make sure you are up-to-date with the latest PIMF repository. 
 
     git pull origin develop
 
-Now you are ready to create a new branch for your new feature or bug-fix. When you create a new branch, use a self-descriptive naming convention. For example, if you are going to fix a bug in Pimf_Util_Cache, name your branch bug/caching:
+Now you are ready to create a new branch for your new feature or bug-fix. When you create a new branch, use a self-descriptive naming convention. For example, if you are going to fix a bug in Pimf\Util\Cache, name your branch bug/caching:
 
     git branch bug/caching
     git checkout bug/caching

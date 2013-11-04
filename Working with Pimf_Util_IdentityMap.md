@@ -5,7 +5,7 @@ cache to prevent duplicate retrieval of the same object data from the database.
 $blogEntry = new AnyModelObject();
 $id        = 'some-unique-id-here';
 
-$identityMap = new Pimf_Util_IdentityMap();
+$identityMap = new Pimf\Util\IdentityMap();
 
 if (true === $identityMap->hasId($id)) {
   return $identityMap->getObject($id);

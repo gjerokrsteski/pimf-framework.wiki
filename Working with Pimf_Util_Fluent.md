@@ -2,7 +2,7 @@ Creates ad-hoc object as data container, using fluent interface, for any purpose
 
 Create a new fluent container with attributes
 ```php
-$model = new Pimf_Util_Fluent(array('name' => 'Lammy'));
+$model = new Pimf\Util\Fluent(array('name' => 'Lammy'));
 ```
 
 Fluently set the value of a few attributes

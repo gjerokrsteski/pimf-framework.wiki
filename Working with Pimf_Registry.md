@@ -2,33 +2,33 @@ A well-known object that other objects can use to find common objects and servic
 
 Common access
 ```php
- $registry = new Pimf_Registry();
+ $registry = new Pimf\Registry();
  $registry->your_key = "123";
 ```
 
 Static access
 ```php
- Pimf_Registry::set('your_key', "123")
- Pimf_Registry::get('your_key')
+ Pimf\Registry::set('your_key', "123")
+ Pimf\Registry::get('your_key')
 ```
 ### Following objects are directly accessible and come out of the box:
 
 **conf** represents the configuration list.
 ```php
- $conf = Pimf_Registry::get('conf')
+ $conf = Pimf\Registry::get('conf')
 ```
 
-**env** represents [Pimf_Environment](https://github.com/gjerokrsteski/pimf/blob/master/core/Pimf/Environment.php) object which delivers methods for server and execution environment information.
+**env** represents [Pimf\Environment](https://github.com/gjerokrsteski/pimf/blob/master/core/Pimf/Environment.php) object which delivers methods for server and execution environment information.
 ```php
- $env = Pimf_Registry::get('env')
+ $env = Pimf\Registry::get('env')
 ```
 
-**logger** represents [Pimf_Logger](https://github.com/gjerokrsteski/pimf/blob/master/core/Pimf/Logger.php) object which delivers methods for common logging options into a file.
+**logger** represents [Pimf\Logger](https://github.com/gjerokrsteski/pimf/blob/master/core/Pimf/Logger.php) object which delivers methods for common logging options into a file.
 ```php
- $logger = Pimf_Registry::get('logger')
+ $logger = Pimf\Registry::get('logger')
 ```
 
-**em** represents [Pimf_EntityManager](https://github.com/gjerokrsteski/pimf/blob/master/core/Pimf/EntityManager.php) object which delivers methods for data persistence and object relational mapping.
+**em** represents [Pimf\EntityManager](https://github.com/gjerokrsteski/pimf/blob/master/core/Pimf/EntityManager.php) object which delivers methods for data persistence and object relational mapping.
 ```php
- $em = Pimf_Registry::get('em')
+ $em = Pimf\Registry::get('em')
 ```
