@@ -1,6 +1,6 @@
 Wrapper for Lightweight Directory Access Protocol and for a access to "Directory Servers".
 
-For use please add the following to the end of the config.app.php file:
+For use please add the following to the end of the [config.app.php](https://github.com/gjerokrsteski/pimf-blog/blob/master/app/config.app.php) file:
 ```php
 'ldap' => array(
 
