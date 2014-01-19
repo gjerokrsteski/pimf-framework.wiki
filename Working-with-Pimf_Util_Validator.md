@@ -4,7 +4,7 @@ Common usage:
     $validator = new Pimf\Util\Validator($this->request->fromGet());
 
     if (!$validator->digit('id') || !$validator->value('id', '>', 0)) {
-      throw new Pimf\Controller_Exception('not valid entry for "id"');
+      throw new Pimf\Controller\Exception('not valid entry for "id"');
     }
 
 Or create a factory of rules:
