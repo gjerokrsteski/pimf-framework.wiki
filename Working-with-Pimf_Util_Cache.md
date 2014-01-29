@@ -2,6 +2,7 @@ It is a simple and fast instant caching into a file at you local system. We reco
 generating static HTML pages.
 
 Write and read temporary data to cache files:
+
 ```php
   $html = 'some sample data here, as string, array or object!';
   $cache_id = '/path/to/directory/'.'my-data-cache-id.html';
@@ -16,10 +17,9 @@ Write and read temporary data to cache files:
 ```
 
 Deleting cache file:
-```php
 
+```php
   $cache_id = '/path/to/directory/'.'my-data-cache-id.html';
 
   $deleted = \Pimf\Util\Cache::forget($cache_id);
-
 ```
