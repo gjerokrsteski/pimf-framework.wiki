@@ -12,7 +12,7 @@ Validating incoming data to make sure data is in accordance to business logic ru
       throw new Pimf\Controller\Exception('not valid entry for "id"');
     }
 
-## Or create a factory of rules:
+## Or factorise a validator by set of rules:
 Even create a set of rules that will be used to validate each attribute of our model.
 In PIMF rules are defined in an array format. Let’s take a look:
 
@@ -30,7 +30,7 @@ In PIMF rules are defined in an array format. Let’s take a look:
       'monitor' => 'alphaNumeric'
     );
 
-    $validator = Pimf\Util\Validator::factory($attributes, $rules);
+    $validator = Pimf\Util\Validator\Factory::get($attributes, $rules);
 
      //...
     $validator->getErrors();
