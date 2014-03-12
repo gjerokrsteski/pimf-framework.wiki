@@ -7,9 +7,9 @@ Create a file instance.
   );
 ```
 
-Create an instance using the factory method for more security.
+Create an instance using the factory-class for more security.
 ```php
-  $uploaded = Pimf\Util\Uploaded::factory($_FILES);
+  $uploaded = Pimf\Util\Uploaded\Factory::get($_FILES);
 ```
 
 Let Pimf\Util\Uploaded work for you.
