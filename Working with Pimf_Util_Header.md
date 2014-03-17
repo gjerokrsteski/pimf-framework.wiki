@@ -17,7 +17,7 @@ Send JSON data
 Pimf\Util\Header::clear();
 Pimf\Util\Header::contentTypeJson();
 
-die(Pimf\Util\Json::encode(array('name'=>'Rob)));
+die(Pimf\Util\Json::encode(array('name'=>'Rob')));
 ```
 
 Sends file as header through any firewall and browser - IE6, IE7, IE8, IE9, FF3.6, FF11, Safari, Chrome, Opera.
