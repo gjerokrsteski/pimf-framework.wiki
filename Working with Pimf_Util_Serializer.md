@@ -4,11 +4,13 @@ Even instances of SimpleXMLElement can be put too! If 'igbinary' a ultra-fast PH
 representation, igbinary stores php data structures in compact binary form.
 
 Serialize
+
 ```php
 $serializedItem = Pimf\Util\Serializer::serialize($item);
 ```
 
 Unserialize
+
 ```php
 $unserializedItem = Pimf\Util\Serializer::unserialize($serializedItem);
 ```

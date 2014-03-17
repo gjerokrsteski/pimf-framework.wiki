@@ -13,6 +13,7 @@ if (true === $identityMap->hasId($id)) {
 ```
 
 Setting objects/instances inti the identity map.
+
 ```php
 $identityMap->set($id, $blogEntry);
 

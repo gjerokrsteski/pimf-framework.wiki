@@ -2,6 +2,7 @@ Pimf\Util\Message is responsible for general message formatting, used for messag
 
 **Common usage**
 
+```php
     $message = new Pimf\Util\Message(
        'Hello %your_name my name is %my_name! '
         .'I am %my_age, how old are you? I like %object!'
@@ -20,10 +21,11 @@ Pimf\Util\Message is responsible for general message formatting, used for messag
      
     // .. output will be..
     // "Hello Ben my name is Matt! I am 21, how old are you? I like food!"
-
+```
 
 **Custom prefixed delimiter for the tokens**
 
+```php
      $message = new Efs_Util\Message(
       'Hello :your_name my name is :my_name! '
         .'I am :my_age, how old are you? I like :object!'
@@ -34,10 +36,11 @@ Pimf\Util\Message is responsible for general message formatting, used for messag
               ->bind('my_name', 'Matt')
               ->bind('my_age', '21')
               ->bind('object', 'food');
-
+```
 
 **Bind tokens at the initialisation**
 
+```php
     $message = new Efs_Util\Message(
       'Hello %your_name my name is %my_name! '
         .'I am %my_age, how old are you? I like %object!',
@@ -48,3 +51,4 @@ Pimf\Util\Message is responsible for general message formatting, used for messag
         'object' => 'food'
       )
     );
+```
